@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "service_id": "qa-t5-peer-ac3d8e3e587d",
+  "runtime": {
+    "profile": "node-22",
+    "command": [
+      "node",
+      "server.js"
+    ],
+    "port": 8080,
+    "memory_mib": 128,
+    "cpu": 1,
+    "pids": 32,
+    "websocket": false
+  },
+  "data": {
+    "kind": "sqlite",
+    "quota_mib": 64
+  },
+  "migrations": "k12/migrations",
+  "egress": [],
+  "secrets": [],
+  "domains": [],
+  "health": {
+    "path": "/healthz",
+    "version_path": "/version"
+  },
+  "read": {
+    "logs": false,
+    "metrics": false,
+    "files": [],
+    "db": {
+      "allow": {
+        "peer_items": [
+          "item_no",
+          "peer_note"
+        ]
+      }
+    }
+  },
+  "restore_check": {
+    "tables": {
+      "peer_items": {
+        "min_rows": 1
+      }
+    },
+    "max_age_hours": 24
+  }
+}
