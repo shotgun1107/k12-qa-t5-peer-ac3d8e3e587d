@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "kind": "expand",
+  "from": "S0",
+  "to": "S1",
+  "sql": "CREATE TABLE peer_items(item_no INTEGER PRIMARY KEY, peer_note TEXT NOT NULL);\nINSERT INTO peer_items VALUES (1,'qa peer');",
+  "checks": [
+    "SELECT count(*)=1 FROM peer_items"
+  ],
+  "accepts": [
+    "S0",
+    "S1"
+  ]
+}
