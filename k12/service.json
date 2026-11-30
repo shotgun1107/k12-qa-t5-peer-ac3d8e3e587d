@@ -17,7 +17,6 @@
     "kind": "sqlite",
     "quota_mib": 64
   },
-  "migrations": "k12/migrations",
   "egress": [],
   "secrets": [],
   "domains": [],
